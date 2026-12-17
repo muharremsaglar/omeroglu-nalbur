@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 72" role="img" aria-label="Ömeroğlu Nalbur Hırdavat logosu">
+  <title>Ömeroğlu Nalbur Hırdavat</title>
+  <!-- Ö harfinin halkası Bingöl ufku: ortada dağ, altında "bin göl". Ö'nün iki noktası kırmızı. -->
+  <style>.mih{fill:#C8232B}.gok{fill:#1747C8}.dag{fill:#0E1F3D}.kar{fill:#fff}.gol{fill:#7FA2F5}.kenar{fill:none;stroke:#0E1F3D;stroke-width:3}</style>
+  <circle class="mih" cx="21" cy="7" r="4.5"/><circle class="mih" cx="43" cy="7" r="4.5"/><circle class="gok" cx="32" cy="42" r="26"/><path class="dag" d="M8 52 L22 30 L29 40 L37 25 L56 52 Z"/><path class="kar" d="M33.5 31 L37 25 L40.5 30.5 L38 29.5 L36 31.5 Z"/><ellipse class="gol" cx="22" cy="56" rx="7" ry="2"/><ellipse class="gol" cx="38" cy="59" rx="9" ry="2.2"/><ellipse class="gol" cx="47" cy="55" rx="4" ry="1.4"/><circle class="kenar" cx="32" cy="42" r="26"/>
+</svg>
