@@ -46,8 +46,8 @@ h3{font-size:1.18rem;font-weight:750;font-stretch:108%}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem}
 
 /* logo */
-.logo{display:inline-flex;align-items:center;gap:.65rem;text-decoration:none}
-.logo-mark{width:42px;height:47px;flex:none}
+.logo{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none}
+.logo-mark{width:54px;height:61px;flex:none;margin-top:-6px}
 /* logo: Ö harfinin halkası Bingöl ufku; ortada dağ, altında "bin göl", noktaları turuncu */
 .logo-mark .mih{fill:var(--sari)}
 .logo-mark .gok{fill:var(--acik)}
@@ -57,9 +57,10 @@ h3{font-size:1.18rem;font-weight:750;font-stretch:108%}
 .logo-mark .kenar{fill:none;stroke:var(--kobalt-d);stroke-width:3}
 .header .logo-mark .kenar,.footer .logo-mark .kenar{stroke:#fff;stroke-width:2.5}
 .header .logo-mark .mih,.footer .logo-mark .mih{fill:#F39200}
-.logo-type{display:flex;flex-direction:column;line-height:1}
+.logo-type{display:inline-flex;flex-direction:column;line-height:1;width:max-content}
+/* alt satır, "Ömeroğlu" ile aynı genişlikte biter */
 .logo-type strong{font-size:1.55rem;font-weight:900;font-stretch:125%;color:var(--lacivert);letter-spacing:-.015em}
-.logo-type span{font-size:.86rem;font-weight:500;color:var(--soluk);margin-top:.22rem;letter-spacing:.01em}
+.logo-type span{font-size:.92rem;font-weight:600;color:var(--soluk);margin-top:.3rem;letter-spacing:.1em;text-align:justify;text-align-last:justify}
 
 /* üst kısım: mağaza sitelerindeki gibi üç kat (bilgi çubuğu, logo-arama-telefon, kategori menüsü) */
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -350,9 +351,9 @@ details p{padding:0 0 1.1rem;color:var(--soluk);max-width:60ch}
 }
 @media (max-width:640px){
   body{font-size:16px;padding-bottom:58px}
-  .logo-mark{width:36px;height:40px}
+  .logo-mark{width:46px;height:52px}
   .logo-type strong{font-size:1.3rem}
-  .logo-type span{font-size:.78rem}
+  .logo-type span{font-size:.8rem}
   .call{display:none}
   .menu-btn{margin-left:auto}
   .topbar-in span:last-child{display:none}
